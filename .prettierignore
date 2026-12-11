@@ -1,0 +1,13 @@
+.next/
+node_modules/
+out/
+build/
+coverage/
+public/
+.playwright-cli/
+*.tsbuildinfo
+package-lock.json
+prisma/migrations/
+prisma/schema.prisma
+.env*
+*.md
